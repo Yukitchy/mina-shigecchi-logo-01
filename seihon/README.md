@@ -4,4 +4,5 @@
 - shigecchi-lockup.png … ロゴアート＋タイプロゴ = out/2-lockup.png
 - shigecchi-icon.png（512）/ -16 / -32 / -180 … ロゴアート単体・ファビコン = out/2-*.png
 - shigecchi-og.jpg … OGP = out/2-og.jpg
-サービス本体の画面はまだ無いので、作る時はここから取ること。
+- shigecchi-lockup-t.png / shigecchi-icon-t.png … **透過正本**（2026-12-04）。上の lockup / icon から外側の白だけを抜いたもの。形と色は触っていない（キャラの白い体は残す）。作り方 `python3 ~/mina-shigecchi-site-01/tools/clear.py shigecchi-lockup.png shigecchi-lockup-t.png`
+サービス画面（本番 https://yukitchy.github.io/mina-shigecchi-site-01/app/ ）はここの透過正本を使う。
